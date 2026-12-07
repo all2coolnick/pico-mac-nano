@@ -47,7 +47,7 @@ The firmware folder includes the following firmware versions :
 
 **v3.2** Original production release built with the standard 128K RAM (this is the version used on all pre-assembled & kit form pico-mac-nanos shipped up until 20th November 2026). 
 
-**v23** includes a raft of additional features; full audio support, improved USB device support, fixed pre-boot flicker, boot image select, multiple volume support, and andshort's very cool disk light and PC control functions. There is a standard 128K build and one with the 208K memory option enabled.
+**v24** includes a raft of additional features; full audio support, improved USB device support, fixed pre-boot flicker, boot image select, multiple volume support, and andshort's very cool disk light and PC control functions. There is a standard 128K build and one with the 208K memory option enabled.
 
 ## Disk images
 
